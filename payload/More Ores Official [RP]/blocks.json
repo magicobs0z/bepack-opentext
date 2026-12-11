@@ -1,0 +1,320 @@
+{
+	"format_version": [
+		1,
+		1,
+		0
+	],
+	"sns:topaz_ore": {
+		"sound": "stone",
+		"textures": "sns_topaz_ore"
+	},
+	"sns:deepslate_topaz_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_topaz_ore"
+	},
+	"sns:garnet_ore": {
+		"sound": "stone",
+		"textures": "sns_garnet_ore"
+	},
+	"sns:deepslate_garnet_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_garnet_ore"
+	},
+	"sns:alexandrite_ore": {
+		"sound": "stone",
+		"textures": "sns_alexandrite_ore"
+	},
+
+	"sns:deepslate_alexandrite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_alexandrite_ore"
+	},
+	"sns:scheelite_ore": {
+		"sound": "stone",
+		"textures": "sns_scheelite_ore"
+	},
+	"sns:deepslate_scheelite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_scheelite_ore"
+	},
+	"sns:malachite_ore": {
+		"sound": "stone",
+		"textures": "sns_malachite_ore"
+	},
+	"sns:deepslate_malachite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_malachite_ore"
+	},
+	"sns:axinite_ore": {
+		"sound": "stone",
+		"textures": "sns_axinite_ore"
+	},
+	"sns:deepslate_axinite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_axinite_ore"
+	},
+	"sns:tanzanite_ore": {
+		"sound": "stone",
+		"textures": "sns_tanzanite_ore"
+	},
+	"sns:deepslate_tanzanite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_tanzanite_ore"
+	},
+	"sns:kunzite_ore": {
+		"sound": "stone",
+		"textures": "sns_kunzite_ore"
+	},
+	"sns:deepslate_kunzite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_kunzite_ore"
+	},
+	"sns:adamantite_ore": {
+		"sound": "stone",
+		"textures": "sns_adamantite_ore"
+	},
+	"sns:deepslate_adamantite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_adamantite_ore"
+	},
+	"sns:ruby_ore": {
+		"sound": "stone",
+		"textures": "sns_ruby_ore"
+	},
+	"sns:deepslate_ruby_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_ruby_ore"
+	},
+	"sns:white_diamond_block": {
+		"sound": "metal",
+		"textures": "sns_white_diamond_block"
+	},
+	"sns:white_diamond_ore": {
+		"sound": "stone",
+		"textures": "sns_white_diamond_ore"
+	},
+	"sns:deepslate_white_diamond_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_white_diamond_ore"
+	},
+	"sns:topaz_block": {
+		"sound": "metal",
+		"textures": "sns_topaz_block"
+	},
+	"sns:garnet_block": {
+		"sound": "metal",
+		"textures": "sns_garnet_block"
+	},
+	"sns:malachite_block": {
+		"sound": "metal",
+		"textures": "sns_malachite_block"
+	},
+	"sns:alexandrite_block": {
+		"sound": "metal",
+		"textures": "sns_alexandrite_block"
+	},
+	"sns:scheelite_block": {
+		"sound": "metal",
+		"textures": "sns_scheelite_block"
+	},
+	"sns:tanzanite_block": {
+		"sound": "metal",
+		"textures": "sns_tanzanite_block"
+	},
+	"sns:axinite_block": {
+		"sound": "metal",
+		"textures": "sns_axinite_block"
+	},
+	"sns:kunzite_block": {
+		"sound": "metal",
+		"textures": "sns_kunzite_block"
+	},
+	"sns:ruby_block": {
+		"sound": "metal",
+		"textures": "sns_ruby_block"
+	},
+	"sns:mythril_block": {
+		"sound": "metal",
+		"textures": "sns_mythril_block"
+	},
+	"sns:mythril_ore": {
+		"sound": "stone",
+		"textures": "sns_mythril_ore"
+	},
+	"sns:deepslate_mythril_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_mythril_ore"
+	},
+	"sns:adamantite_block": {
+		"sound": "metal",
+		"textures": "sns_adamantite_block"
+	},
+	"sns:nether_great_ruby_ore": {
+		"sound": "netherrack",
+		"textures": "sns_nether_great_ruby_ore"
+	},
+	"sns:apatite_ore": {
+		"sound": "stone",
+		"textures": "sns_apatite_ore"
+	},
+	"sns:deepslate_apatite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_apatite_ore"
+	},
+	"sns:apatite_block": {
+		"sound": "metal",
+		"textures": "sns_apatite_block"
+	},
+	"sns:corundum_ore": {
+		"sound": "stone",
+		"textures": "sns_corundum_ore"
+	},
+	"sns:corundum_block": {
+		"sound": "metal",
+		"textures": "sns_corundum_block"
+	},
+	"sns:nether_infernal_ore": {
+		"sound": "netherrack",
+		"textures": "sns_nether_infernal_ore"
+	},
+	"sns:infernal_block": {
+		"sound": "metal",
+		"textures": "sns_infernal_block"
+	},
+	"sns:pink_diamond_ore": {
+		"sound": "stone",
+		"textures": "sns_pink_diamond_ore"
+	},
+	"sns:deepslate_pink_diamond_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_pink_diamond_ore"
+	},
+	"sns:pink_diamond_block": {
+		"sound": "metal",
+		"textures": "sns_pink_diamond_block"
+	},
+	"sns:onyx_ore": {
+		"sound": "stone",
+		"textures": "sns_onyx_ore"
+	},
+	"sns:deepslate_onyx_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_onyx_ore"
+	},
+	"sns:onyx_block": {
+		"sound": "metal",
+		"textures": "sns_onyx_block"
+	},
+	"sns:fluorite_ore": {
+		"sound": "stone",
+		"textures": "sns_fluorite_ore"
+	},
+	"sns:deepslate_fluorite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_fluorite_ore"
+	},
+	"sns:fluorite_block": {
+		"sound": "metal",
+		"textures": "sns_fluorite_block"
+	},
+	"sns:nether_dragon_scale_ore": {
+		"sound": "netherrack",
+		"textures": "sns_nether_dragon_scale_ore"
+	},
+	"sns:dragon_scale_block": {
+		"sound": "metal",
+		"textures": "sns_dragon_scale_block"
+	},
+	"sns:beryl_ore": {
+		"sound": "stone",
+		"textures": "sns_beryl_ore"
+	},
+	"sns:deepslate_beryl_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_beryl_ore"
+	},
+	"sns:beryl_block": {
+		"sound": "metal",
+		"textures": "sns_beryl_block"
+	},
+	"sns:nether_echo_ore": {
+		"sound": "netherrack",
+		"textures": "sns_nether_echo_ore"
+	},
+	"sns:echo_block": {
+		"sound": "metal",
+		"textures": "sns_echo_block"
+	},
+	"sns:jasper_block": {
+		"sound": "metal",
+		"textures": "sns_jasper_block"
+	},
+	"sns:jasper_ore": {
+		"sound": "stone",
+		"textures": "sns_jasper_ore"
+	},
+	"sns:deepslate_jasper_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_jasper_ore"
+	},
+	"sns:sapphire_block": {
+		"sound": "metal",
+		"textures": "sns_sapphire_block"
+	},
+	"sns:deepslate_sapphire_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_sapphire_ore"
+	},
+	"sns:sapphire_ore": {
+		"sound": "stone",
+		"textures": "sns_sapphire_ore"
+	},
+	"sns:platinum_ore": {
+		"sound": "stone",
+		"textures": "sns_platinum_ore"
+	},
+	"sns:deepslate_platinum_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_platinum_ore"
+	},
+	"sns:platinum_block": {
+		"sound": "metal",
+		"textures": "sns_platinum_block"
+	},
+	"sns:cyanite_ore": {
+		"sound": "stone",
+		"textures": "sns_cyanite_ore"
+	},
+	"sns:deepslate_cyanite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_cyanite_ore"
+	},
+	"sns:cyanite_block": {
+		"sound": "metal",
+		"textures": "sns_cyanite_block"
+	},
+	"sns:zircon_ore": {
+		"sound": "stone",
+		"textures": "sns_zircon_ore"
+	},
+	"sns:deepslate_zircon_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_zircon_ore"
+	},
+	"sns:zircon_block": {
+		"sound": "metal",
+		"textures": "sns_zircon_block"
+	},
+	"sns:pyrite_ore": {
+		"sound": "stone",
+		"textures": "sns_pyrite_ore"
+	},
+	"sns:deepslate_pyrite_ore": {
+		"sound": "deepslate",
+		"textures": "sns_deepslate_pyrite_ore"
+	},
+	"sns:pyrite_block": {
+		"sound": "metal",
+		"textures": "sns_pyrite_block"
+	}
+}

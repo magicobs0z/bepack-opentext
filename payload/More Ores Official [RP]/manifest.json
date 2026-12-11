@@ -1,0 +1,45 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "More Ores Official [RP]",
+		"description": "§lThis add-on was published on MCPEDL and Curseforge",
+		"uuid": "4371cfa1-a5e7-44a8-81c1-8aa02d4c191a",
+		"version": [
+			1,
+			7,
+			1
+		],
+		"min_engine_version": [
+			1,
+			21,
+			50
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "6bc56934-7551-4ab4-a387-59086b3e4715",
+			"version": [
+				1,
+				7,
+				1
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "1566a3c4-88f8-430c-b67c-e499e199bcc9",
+			"version": [
+				1,
+				7,
+				1
+			]
+		}
+	],
+	"metadata": {
+		"authors": [
+			"SANGTP"
+		],
+		"product_type": "addon"
+	}
+}

@@ -1,15 +1,124 @@
 {
-  "schema_version": 2,
-  "id": "example.my-pack",
-  "name": "BePack V2 template",
   "author": {
-    "name": "Example Author"
+    "name": "magicgbs0z"
   },
-  "description": "",
-  "version": "0.1.0",
-  "license": "CC0-1.0",
+  "description": "copperlamp牛逼",
+  "game_version": "1.26.60.05",
+  "id": "workshop.pack-35b7deec57bd465b9ebf19a8b39934eb",
+  "license": "MIT",
+  "loader": {
+    "id": "levilamina",
+    "version": "26.60.14"
+  },
   "mode": "standard",
+  "name": "testbe",
+  "overrides": [
+    {
+      "path": "overrides/Gmail/go.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "target": "Gmail/go.txt"
+    },
+    {
+      "path": "overrides/Gmail/滚木.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "target": "Gmail/滚木.txt"
+    }
+  ],
+  "repository": "https://github.com/magicobs0z/bepack-opentext",
+  "resources": [
+    {
+      "sha256": "d958be13ab77d23fbe41af90b8e97058c6891c78ee7b2159d7897bc5be3c3718",
+      "type": "native-mod",
+      "url": "https://github.com/MarmieQi/LHolo/releases/download/v26.60.7/LHolo-client-windows-x64.zip"
+    },
+    {
+      "path": "payload/BladeX-PvP-Practice-Map-1.3.3-26-70-b2542155-d756-4563-83af-898b604ae4ab",
+      "type": "world"
+    },
+    {
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "type": "shader-pack",
+      "url": "https://edge.forgecdn.net/files/10018/745/ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
+      "sha256": "769dce4ace9efb067042fea48a61e7930888f5672bf4d09a20c9fe5ba5c3b3e8",
+      "type": "native-mod",
+      "url": "https://github.com/amatouhake/Lamium/releases/download/v0.11.0/Lamium-0.11.0-client-windows-x64.zip"
+    },
+    {
+      "sha256": "e216717fbc3799231c22baf4c496675f18f2ed4842109b9f25136a4e202a9809",
+      "type": "resource-pack",
+      "url": "https://edge.forgecdn.net/files/6930/929/Ty-el%20UI%20v1.2.5a.mcpack"
+    },
+    {
+      "sha256": "58c7d0da4e01522fe1acb29d7987c4719637bd1ed4e1bfb196d7b798b364093f",
+      "type": "native-mod",
+      "url": "https://github.com/AFAlimru/ModMenuBE/releases/download/v0.3.0/ModMenuBE-client-windows-x64.zip"
+    },
+    {
+      "path": "payload/More Ores Official [RP]",
+      "type": "resource-pack"
+    },
+    {
+      "path": "payload/Map 40 - Cliffside II-e467079b-daa0-4fcd-aaa9-88a741af7564",
+      "type": "world"
+    },
+    {
+      "sha256": "9df8595e59b5bc52a9739839dc923b624d17908b33dc797a60e3a051675cc8d5",
+      "type": "native-mod",
+      "url": "https://github.com/ch1-k-mc/BetterF3-Bedrock/releases/download/v0.2.1/BetterF3-client-windows-x64.zip"
+    },
+    {
+      "sha256": "f43325f9f1820e14bc3a91b82e673e99ec2f5f8df7d491570e9e4bf06c85c5b5",
+      "type": "behavior-pack",
+      "url": "https://edge.forgecdn.net/files/8216/708/More%20Ores%20Official%20v1.7.1.mcaddon"
+    },
+    {
+      "sha256": "a4ab4644ed37f701946684870f88249b5e8a09f87073a978a312e419b20fec4c",
+      "type": "resource-pack",
+      "url": "https://edge.forgecdn.net/files/7005/501/A%20Magic%20Way%20Resource%20v1.9.mcpack"
+    },
+    {
+      "path": "payload/pack.name",
+      "type": "resource-pack"
+    },
+    {
+      "sha256": "91f4862f1c3b3afd8f7e5164a021ce3e1de6a395c3dd9749eca527513471af4a",
+      "type": "behavior-pack",
+      "url": "https://edge.forgecdn.net/files/9524/858/Morphing-Bracelet.mcaddon"
+    },
+    {
+      "sha256": "0fbfcac4a13283a69b1ef9a84063332b9280d685484e4c22a2d6814b36aa9d05",
+      "type": "resource-pack",
+      "url": "https://edge.forgecdn.net/files/9508/134/FPS-booster-v2.3.mcpack"
+    },
+    {
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "type": "shader-pack",
+      "url": "https://edge.forgecdn.net/files/7251/787/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
+    },
+    {
+      "sha256": "a22a4f0a2ab0588c1463a6c1a4ddd0927460d6816d50f96032fd9a8485b08dce",
+      "type": "native-mod",
+      "url": "https://github.com/MRUIAW/TACZ-Bedrock/releases/download/v1.2.0-beta.3/TACZ-Bedrock-client-windows-x64.zip"
+    },
+    {
+      "sha256": "8dc64ec54c17ffffe3335977a1b8adee547eee94383be7342984d4261e8f549c",
+      "type": "native-mod",
+      "url": "https://github.com/engsr6982/FastMiner/releases/download/v0.21.1/FastMiner-server-windows-x64.zip"
+    },
+    {
+      "sha256": "824504bc937f9570277c0a809f5059ae4a5fe70c413cf4459b6ccff4dfed7ebe",
+      "type": "shader-pack",
+      "url": "https://edge.forgecdn.net/files/8889/135/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip"
+    },
+    {
+      "sha256": "0db8fdefb4bf8a1bff396871dfdc92ab4bff46fd5465878c36021e38c83972d3",
+      "type": "native-mod",
+      "url": "https://github.com/LiteLDev/Arke/releases/download/v0.2.0/Arke-client-windows-x64.zip"
+    }
+  ],
+  "schema_version": 2,
   "target": "windows",
-  "game_version": "1.26.51.01",
-  "resources": []
+  "version": "0.1.1"
 }

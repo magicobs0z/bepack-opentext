@@ -1,0 +1,280 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.armor.chestplate2",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [
+					0,
+					1.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "waist",
+					"pivot": [
+						0,
+						12,
+						0
+					]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [
+						0,
+						24,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								12,
+								-2
+							],
+							"size": [
+								8,
+								12,
+								4
+							],
+							"inflate": 1.01,
+							"uv": [
+								16,
+								16
+							]
+						}
+					]
+				},
+				{
+					"name": "rightArm",
+					"parent": "body",
+					"pivot": [
+						-5,
+						22,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-8,
+								12,
+								-2
+							],
+							"size": [
+								4,
+								12,
+								4
+							],
+							"inflate": 1,
+							"uv": [
+								40,
+								16
+							]
+						},
+						{
+							"origin": [
+								-9.075,
+								19.55,
+								-2
+							],
+							"size": [
+								0,
+								5,
+								4
+							],
+							"uv": {
+								"north": {
+									"uv": [
+										62,
+										18
+									],
+									"uv_size": [
+										-1,
+										9
+									]
+								},
+								"east": {
+									"uv": [
+										56,
+										18
+									],
+									"uv_size": [
+										5,
+										9
+									]
+								},
+								"south": {
+									"uv": [
+										64,
+										18
+									],
+									"uv_size": [
+										0,
+										9
+									]
+								},
+								"west": {
+									"uv": [
+										61,
+										18
+									],
+									"uv_size": [
+										3,
+										9
+									]
+								},
+								"up": {
+									"uv": [
+										64,
+										23
+									],
+									"uv_size": [
+										0,
+										4
+									]
+								},
+								"down": {
+									"uv": [
+										64,
+										22
+									],
+									"uv_size": [
+										0,
+										-4
+									]
+								}
+							}
+						}
+					]
+				},
+				{
+					"name": "rightItem",
+					"parent": "rightArm",
+					"pivot": [
+						-6,
+						15,
+						1
+					]
+				},
+				{
+					"name": "leftArm",
+					"parent": "body",
+					"pivot": [
+						5,
+						22,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								4,
+								12,
+								-2
+							],
+							"size": [
+								4,
+								12,
+								4
+							],
+							"inflate": 1,
+							"uv": [
+								40,
+								16
+							],
+							"mirror": true
+						},
+						{
+							"origin": [
+								9.075,
+								19.55,
+								-2
+							],
+							"size": [
+								0,
+								5,
+								4
+							],
+							"uv": {
+								"north": {
+									"uv": [
+										61,
+										18
+									],
+									"uv_size": [
+										1,
+										9
+									]
+								},
+								"east": {
+									"uv": [
+										64,
+										18
+									],
+									"uv_size": [
+										-3,
+										9
+									]
+								},
+								"south": {
+									"uv": [
+										64,
+										18
+									],
+									"uv_size": [
+										0,
+										9
+									]
+								},
+								"west": {
+									"uv": [
+										61,
+										18
+									],
+									"uv_size": [
+										-5,
+										9
+									]
+								},
+								"up": {
+									"uv": [
+										64,
+										23
+									],
+									"uv_size": [
+										0,
+										4
+									]
+								},
+								"down": {
+									"uv": [
+										64,
+										22
+									],
+									"uv_size": [
+										0,
+										-4
+									]
+								}
+							}
+						}
+					]
+				},
+				{
+					"name": "leftItem",
+					"parent": "leftArm",
+					"pivot": [
+						6,
+						15,
+						1
+					]
+				}
+			]
+		}
+	]
+}

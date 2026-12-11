@@ -1,0 +1,5 @@
+// BladeX PvP Practice
+// © 2026 BladeX. All Rights Reserved.
+// Copying, redistributing, modifying, reusing, or re-creating this code (manually or with AI tools) without written permission is prohibited.
+// See LICENSE.md.
+import { system, world } from '@minecraft/server' ; const PREFIX = 'bpp:duel_totems_' ; const DEFAULTS = { smp: 2, mace: 3, sword: 1, uhc: 1 } ; export function getTotemLimit(gamemode) { const key = PREFIX + gamemode.toLowerCase() ; try { const raw = world.getDynamicProperty(key) ; if (raw !== undefined) { const val = parseInt(raw, 10) ; if (!isNaN(val) && val >= 0) return val } } catch (e) {} return DEFAULTS[gamemode.toLowerCase()] ?? 1 } export function setTotemLimit(gamemode, count) { const key = PREFIX + gamemode.toLowerCase() ; system.run(() => { try { world.setDynamicProperty(key, String(count)) } catch (e) { console.warn('Failed to save totem limit:', e) } }) }

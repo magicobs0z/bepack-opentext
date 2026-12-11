@@ -1,0 +1,57 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "BladeX Better TNT Minecarts",
+    "description": "TNT minecarts blow up when a fire-lit arrow hits them: faster arrows make bigger explosions.",
+    "uuid": "53c94efe-89bd-4eff-bc26-40a362dd442f",
+    "version": [
+      1,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "14575e5f-0f33-4b37-ae6c-25b23b2bb063",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "e01ac8a5-e56d-4ff4-aba5-43bad04765f1",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.3.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "BladeX"
+    ],
+    "url": "https://discord.gg/dXbY7JGZAU",
+    "license": "All Rights Reserved (free to use, no redistribution)"
+  }
+}

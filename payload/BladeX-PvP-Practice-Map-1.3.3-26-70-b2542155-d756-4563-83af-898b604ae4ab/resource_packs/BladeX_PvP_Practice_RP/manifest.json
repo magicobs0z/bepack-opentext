@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "An add-on for BladeX PvP Practice Map",
+    "name": "BladeX PvP Practice RP",
+    "uuid": "ecf1d631-dfb3-463d-9302-f4702dfd8843",
+    "version": [
+      1,
+      3,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "An add-on for BladeX PvP Practice Map",
+      "type": "resources",
+      "uuid": "5de70d98-606d-4763-86dc-eae7968736ae",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "version": [
+    1,
+    3,
+    3
+  ],
+  "metadata": {
+    "authors": [
+      "BladeX"
+    ],
+    "license": "All Rights Reserved",
+    "url": "https://discord.gg/dXbY7JGZAU"
+  }
+}

@@ -1,0 +1,56 @@
+{
+   "entity_sounds" : {
+      "entities" : {
+         "player" : {
+            "events" : {
+               "death" : "",
+               "death.in.water" : "",
+               "hurt" : "",
+               "hurt.in.water" : ""
+            },
+            "variants" : {
+               "key" : "query.property('morphing_bracelet:entity') == 69 ? 'warden' : query.property('morphing_bracelet:entity') == 80 ? 'breeze' : query.property('morphing_bracelet:entity') == 81 ? 'creaking' : 'default'",
+               "map" : {
+                  "default" : {},
+                  "warden" : {
+                     "events" : {
+                        "heartbeat" : {
+                           "pitch" : 1.0,
+                           "sound" : "mob.warden.heartbeat",
+                           "volume" : 5.0
+                        }
+                     }
+                  },
+                  "breeze" : {
+                     "events" : {
+                        "reflect" : {
+                           "pitch" : 1.0,
+                           "sound" : "mob.breeze.deflect",
+                           "volume" : 1.0
+                        }
+                     }
+                  },
+                  "creaking": {
+                     "events" : {
+                        "creaking_heart_spawn" : "mob.creaking.spawn",
+                        "death" : "mob.creaking.death",
+                        "freeze" : "mob.creaking.freeze",
+                        "unfreeze" : "mob.creaking.unfreeze"
+                     },
+                     "pitch" : 1.0,
+                     "volume" : 1.0
+                  }
+               }
+            }
+         }
+      }
+   },
+   "individual_event_sounds" : {
+      "events" : {
+         "block.sweet_berry_bush.hurt" : "",
+         "mob.player.hurt_drown" : "",
+         "mob.player.hurt_freeze" : "",
+         "mob.player.hurt_on_fire" : ""
+      }
+   }
+}

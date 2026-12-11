@@ -1,0 +1,5 @@
+// BladeX PvP Practice
+// © 2026 BladeX. All Rights Reserved.
+// Copying, redistributing, modifying, reusing, or re-creating this code (manually or with AI tools) without written permission is prohibited.
+// See LICENSE.md.
+import { world } from '@minecraft/server' ; import './kits/load.js'; import './bots/controller.js'; import './bots/ai/effects/watchdog.js'; import './bots/healthIndicator.js'; import './commands/index.js'; import { LOBBY } from './game/locations.js'; world.afterEvents.playerSpawn.subscribe((event) => { const player = event.player; if (!player) return; const flag = world.getDynamicProperty(`bpp:left_duel_${player.id}`); if (flag === 'true') { world.setDynamicProperty(`bpp:left_duel_${player.id}`, undefined); try { player.teleport(LOBBY.playerSpawn); player.runCommand('clear @s'); player.runCommand('effect @s clear'); } catch (e) {} } });

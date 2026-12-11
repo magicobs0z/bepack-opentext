@@ -1,4 +1,4 @@
-# BePack V2 工程模板
+# 太牛逼了铜傀儡启动器
 
 此分支提供 BePack V2 Windows 客户端标准包的最小 Git 工程。V1 工具和发布工作流仍保留在 main。
 

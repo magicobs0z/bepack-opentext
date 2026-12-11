@@ -1,0 +1,5 @@
+// BladeX PvP Practice
+// © 2026 BladeX. All Rights Reserved.
+// Copying, redistributing, modifying, reusing, or re-creating this code (manually or with AI tools) without written permission is prohibited.
+// See LICENSE.md.
+export const MACE_DUEL_CONFIG = { enchant: 'density', windBurst: true, windchargeLevel: 1, escapeMethod: 'water', axe: true, stunSlam: false } ; export const MACE_DUEL_CAPABILITIES = { bot: { windcharge: false, escapeCobwebs: false, placeCobwebs: false, pearlToReach: false, useAxe: false, stunSlam: false }, easy: { windcharge: true, escapeCobwebs: true, placeCobwebs: false, pearlToReach: false, useAxe: true, stunSlam: false }, normal: { windcharge: true, escapeCobwebs: true, placeCobwebs: false, pearlToReach: false, useAxe: true, stunSlam: false }, hard: { windcharge: true, escapeCobwebs: true, placeCobwebs: false, pearlToReach: false, useAxe: true, stunSlam: false }, hacker: { windcharge: true, escapeCobwebs: true, placeCobwebs: false, pearlToReach: false, useAxe: true, stunSlam: false } }
